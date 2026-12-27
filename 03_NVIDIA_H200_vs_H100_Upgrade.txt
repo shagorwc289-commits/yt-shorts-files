@@ -1,0 +1,9 @@
+A supplier offers you the H200 as the obvious upgrade from your H100 fleet. The price is higher, the delivery sounds urgent, and nobody mentions the awkward detail. What exactly are you paying for?
+
+You are paying for memory, not a faster processor. NVIDIA lists the same peak arithmetic rates for the H200 SXM and H100 SXM. What changes is capacity, from eighty to one hundred and forty-one gigabytes, and memory bandwidth, from three point three five to four point eight terabytes per second. That is seventy-six percent more room and about forty-three percent more bandwidth.
+
+Independent testing shows why that distinction matters. On short requests, one inference provider measured roughly equal performance in one precision and eleven percent better in another. On very long inputs, the same provider measured up to three point four times the performance, because the H100 was starved of memory.
+
+So audit your current fleet first. Check how often jobs fail for memory, how full the cache runs, and whether users queue at peak hours.
+
+Upgrade to the H200 where memory is the proven bottleneck, and it can feel like a new generation. Upgrade a compute-bound fleet, and you bought expensive empty space. And check the exact variant in every quote, because an NVL card and an SXM module share memory figures but differ in power, compute rate, and how many cards can link together. Let your own utilisation graphs make this decision.

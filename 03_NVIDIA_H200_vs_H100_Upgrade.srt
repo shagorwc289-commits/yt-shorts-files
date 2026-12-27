@@ -1,0 +1,115 @@
+1
+00:00:00,000 --> 00:00:05,100
+A supplier offers you the H200 as the
+obvious upgrade from your H100 fleet.
+
+2
+00:00:05,740 --> 00:00:11,000
+The price is higher, the delivery sounds
+urgent, and nobody mentions the awkward detail.
+
+3
+00:00:11,540 --> 00:00:13,420
+What exactly are you paying for?
+
+4
+00:00:13,980 --> 00:00:16,920
+You are paying for memory, not a faster
+processor.
+
+5
+00:00:18,180 --> 00:00:24,121
+NVIDIA lists the same peak arithmetic
+rates for the H200 SXM and H100 SXM.
+
+6
+00:00:24,240 --> 00:00:28,221
+What changes is capacity, from eighty to
+one hundred and forty-one
+
+7
+00:00:28,260 --> 00:00:32,970
+gigabytes, and memory bandwidth, from
+three point three five to four
+
+8
+00:00:33,020 --> 00:00:34,720
+point eight terabytes per second.
+
+9
+00:00:35,500 --> 00:00:40,160
+That is seventy-six percent more room and
+about forty-three percent more bandwidth.
+
+10
+00:00:41,020 --> 00:00:43,740
+Independent testing shows why that
+distinction matters.
+
+11
+00:00:44,520 --> 00:00:48,520
+On short requests, one inference provider
+measured roughly equal performance
+
+12
+00:00:48,520 --> 00:00:51,780
+in one precision and eleven percent better
+in another.
+
+13
+00:00:52,420 --> 00:00:56,296
+On very long inputs, the same provider
+measured up to three
+
+14
+00:00:56,360 --> 00:01:01,060
+point four times the performance, because
+the H100 was starved of memory.
+
+15
+00:01:01,840 --> 00:01:03,640
+So audit your current fleet first.
+
+16
+00:01:04,180 --> 00:01:07,600
+Check how often jobs fail for memory, how
+full the cache
+
+17
+00:01:07,600 --> 00:01:10,460
+runs, and whether users queue at peak
+hours.
+
+18
+00:01:11,220 --> 00:01:14,880
+Upgrade to the H200 where memory is the
+proven bottleneck,
+
+19
+00:01:15,420 --> 00:01:17,240
+and it can feel like a new generation.
+
+20
+00:01:18,120 --> 00:01:22,180
+Upgrade a compute-bound fleet, and you
+bought expensive empty space.
+
+21
+00:01:22,940 --> 00:01:26,980
+And check the exact variant in every
+quote, because an NVL
+
+22
+00:01:26,980 --> 00:01:30,868
+card and an SXM module share memory
+figures but differ in
+
+23
+00:01:30,900 --> 00:01:34,400
+power, compute rate, and how many cards
+can link together.
+
+24
+00:01:35,340 --> 00:01:37,700
+Let your own utilisation graphs make this
+decision.
